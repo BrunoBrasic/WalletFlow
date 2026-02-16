@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Wallet Flow</string>
+    <string name="totalBalanceLabel">Ukupno stanje</string>
+    <string name="incomeLabel">Prihod</string>
+    <string name="expenseLabel">Trošak</string>
+    <string name="amountLabel">Iznos</string>
+    <string name="saveButton">Spremi transakciju</string>
+    <string name="headerLabel">Naslov (npr. Kava)</string>
+    <string name="addNewTransactionLabel">Dodaj novu transakciju</string>
+    <string name="historyTransactionLabel">Povijest transakcija</string>
+    <string name="backLabel">Nazad</string>
+    <string name="viewAllLabel">Vidi sve</string>
+    <string name="updateButton">Ažuriraj transakciju</string>
+    <string name="cancel">Odustani</string>
+    <string name="deleteLabel">Obriši</string>
+    <string name="totalSpentLabel">Ukupno potrošeno</string>
+    <string name="statExpensesLabel">Statistika troškova</string>
+    <string name="categoryLabel">Kategorija</string>
+    <string name="catFood">Hrana</string>
+    <string name="catTransport">Prijevoz</string>
+    <string name="catBills">Režije</string>
+    <string name="catSalary">Plaća</string>
+    <string name="catSport">Sport</string>
+    <string name="catEntertainment">Zabava</string>
+    <string name="catOther">Ostalo</string>
+    <string name="inputLabel">Unos</string>
+    <string name="statLabel">Statistika</string>
+</resources>
+
